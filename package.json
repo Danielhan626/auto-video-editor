@@ -1,0 +1,29 @@
+{
+  "name": "auto-video-editor",
+  "version": "1.0.0",
+  "description": "Linux 独立全自动短视频剪辑台（方案 A）：Node.js + FFmpeg concat，零 npm 依赖",
+  "type": "module",
+  "private": false,
+  "bin": {
+    "auto-video-editor": "./src/cli.mjs"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "cli": "node src/cli.mjs",
+    "test": "node scripts/e2e-test.mjs",
+    "index": "node src/cli.mjs index",
+    "run": "node src/cli.mjs run"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "ffmpeg",
+    "concat",
+    "auto-edit",
+    "short-video",
+    "nodejs"
+  ],
+  "license": "MIT",
+  "dependencies": {}
+}

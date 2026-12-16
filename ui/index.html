@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>自动剪辑台 · 方案 A</title>
+  <link rel="stylesheet" href="/ui/style.css" />
+</head>
+<body>
+  <header>
+    <strong>自动剪辑台</strong>
+    <span>Linux · FFmpeg concat · 方案 A</span>
+  </header>
+  <main>
+    <label>素材目录（绝对路径）
+      <input id="library" placeholder="/path/to/footage" />
+    </label>
+    <label>产品名
+      <input id="product" placeholder="示例产品" />
+    </label>
+    <label>标题
+      <input id="title" placeholder="自动剪辑成片" />
+    </label>
+    <label>带货文案（逗号/句号拆镜）
+      <textarea id="script" rows="8" placeholder="别再为收纳发愁，这款收纳盒一拉开就分层，通勤出差都好用，今天下单还包邮。"></textarea>
+    </label>
+    <div class="row">
+      <label>时长(秒)<input id="duration" type="number" value="20" min="3" max="180" /></label>
+      <label>画幅
+        <select id="ratio">
+          <option value="9:16">9:16</option>
+          <option value="16:9">16:9</option>
+          <option value="1:1">1:1</option>
+        </select>
+      </label>
+      <label>风格
+        <select id="style">
+          <option value="douyin">抖音</option>
+          <option value="red">小红书</option>
+          <option value="wechat">视频号</option>
+          <option value="shop">商品详情</option>
+        </select>
+      </label>
+    </div>
+    <label>高亮关键词（逗号分隔）
+      <input id="highlight" placeholder="包邮,分层" />
+    </label>
+    <label>底部合规字
+      <input id="footer" placeholder="效果因人而异 请以实物为准" />
+    </label>
+    <label>输出目录（可空=自动）
+      <input id="output" placeholder="/tmp/auto-editor-out" />
+    </label>
+    <div class="actions">
+      <button id="btnIndex">只建索引</button>
+      <button id="btnRun" class="primary">拆镜并 concat 出片</button>
+    </div>
+    <pre id="log">待命。</pre>
+  </main>
+  <script src="/ui/app.js"></script>
+</body>
+</html>

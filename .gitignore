@@ -1,0 +1,39 @@
+# dependencies / lock (none required, but ignore if created)
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# runtime outputs
+output/
+local-data/
+.renders/
+.render-temp/
+*.mp4
+*.mov
+*.mkv
+!samples/**
+
+# indexes & reports generated locally
+**/index.json
+**/cut.json
+**/qc_report.json
+**/concat_list.txt
+**/subtitles.srt
+**/subtitles.ass
+**/TEST_REPORT.json
+jianying_draft/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
+*.swp
+
+# secrets / env
+.env
+.env.*
+*.pem
+credentials*
